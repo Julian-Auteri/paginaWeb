@@ -1,11 +1,338 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>proyectito basico</title>
+    <meta name="description" content="Portfolio de Julián Auteri, programador (Angular, TypeScript, JavaScript, Firebase). Técnico Superior en Programación buscando su primera experiencia laboral.">
+    <meta name="theme-color" content="#e1e5e3">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Julián Auteri · Programador">
+    <meta property="og:description" content="Técnico Superior en Programación. Angular, TypeScript, JavaScript y Firebase.">
+    <meta property="og:locale" content="es_AR">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='24'%20fill='%230c6b32'/%3E%3Ctext%20x='50'%20y='50'%20dy='.36em'%20text-anchor='middle'%20font-size='52'%20font-family='monospace'%20font-weight='700'%20fill='%23ffffff'%3EJA%3C/text%3E%3C/svg%3E">
+    <title>Julián Auteri · Programador</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <h1>hola este es mi proyectito</h1>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#inicio" class="logo">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span class="logo-text">Julián<b>Auteri</b></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#perfil">Perfil</a>
+                <a href="#proyecto">Proyecto</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#formacion">Formación</a>
+                <a href="#contacto" class="nav-cta">Contacto</a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="badge">
+                        <span class="badge-dot"></span>
+                        Disponible para mi primera experiencia laboral
+                    </span>
+                    <h1>Hola, soy <span class="accent">Julián Auteri</span></h1>
+                    <p class="role">Programador · Angular · TypeScript</p>
+                    <p class="lead">
+                        Técnico Superior en Programación. Me gusta resolver problemas con código,
+                        desde la lógica de una aplicación hasta la forma en que se navega.
+                        Sigo capacitándome con nuevas tecnologías.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#proyecto" class="btn btn-primary">Ver proyecto</a>
+                        <a href="#contacto" class="btn btn-ghost">Contactar</a>
+                    </div>
+                    <ul class="hero-facts">
+                        <li><strong>2023 – 2025</strong> Técnico Superior en Programación</li>
+                        <li><strong>Argentina</strong> Remoto o presencial</li>
+                    </ul>
+                </div>
+
+                <div class="hero-code">
+                    <div class="code-window">
+                        <div class="code-bar">
+                            <span></span><span></span><span></span>
+                            <em>sobre-mi.ts</em>
+                        </div>
+<pre><code><span class="c-key">const</span> julian <span class="c-op">=</span> {
+  <span class="c-prop">rol</span>: <span class="c-str">"Programador"</span>,
+  <span class="c-prop">stack</span>: [
+    <span class="c-str">"Angular"</span>,
+    <span class="c-str">"TypeScript"</span>,
+    <span class="c-str">"JavaScript"</span>,
+    <span class="c-str">"Firebase"</span>
+  ],
+  <span class="c-prop">idiomas</span>: { <span class="c-prop">ingles</span>: <span class="c-str">"intermedio"</span> },
+  <span class="c-prop">objetivo</span>: <span class="c-str">"primera experiencia"</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PERFIL ================= -->
+        <section class="section" id="perfil">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">01 · Perfil</span>
+                    <h2>Un poco sobre mí</h2>
+                </div>
+                <div class="perfil-grid reveal">
+                    <p class="perfil-text">
+                        Me gradué como <strong>Técnico Superior en Programación</strong> y actualmente
+                        sigo capacitándome con las nuevas tecnologías. Busco mi primera experiencia
+                        laboral donde pueda aplicar los conocimientos adquiridos durante mi formación,
+                        seguir desarrollándome profesionalmente y aportar compromiso, responsabilidad
+                        y capacidad de trabajo en equipo.
+                    </p>
+                    <ul class="perfil-list">
+                        <li>Trabajo en equipo</li>
+                        <li>Orientado a los objetivos</li>
+                        <li>Organización</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROYECTO ================= -->
+        <section class="section section-alt" id="proyecto">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">02 · Proyecto</span>
+                    <h2>Proyecto final universitario</h2>
+                </div>
+
+                <article class="project-card reveal">
+                    <div class="project-main">
+                        <div class="project-meta">
+                            <span class="pill">Noviembre 2024 – Junio 2025</span>
+                            <span class="pill pill-soft">Equipo · GitHub</span>
+                        </div>
+                        <h3>Gestor de elementos con acceso de usuarios</h3>
+                        <p>
+                            Desarrollo de una página web que permite a los usuarios guardar y
+                            gestionar sus elementos, con control de acceso según el estado de
+                            autenticación de cada usuario.
+                        </p>
+
+                        <ul class="task-list">
+                            <li>
+                                <span class="check" aria-hidden="true"></span>
+                                Validaciones de navegación y control de acceso a páginas según
+                                el estado de autenticación.
+                            </li>
+                            <li>
+                                <span class="check" aria-hidden="true"></span>
+                                Restricción de acceso a páginas protegidas para usuarios no
+                                autenticados (guards y validaciones de sesión).
+                            </li>
+                            <li>
+                                <span class="check" aria-hidden="true"></span>
+                                Manejo de la lógica de autenticación y persistencia de sesión.
+                            </li>
+                            <li>
+                                <span class="check" aria-hidden="true"></span>
+                                Trabajo en equipo aplicando buenas prácticas, compartiendo el
+                                repositorio en GitHub.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <aside class="project-side">
+                        <h4>Stack utilizado</h4>
+                        <ul class="stack-list">
+                            <li>Angular</li>
+                            <li>TypeScript</li>
+                            <li>JavaScript</li>
+                            <li>Firebase</li>
+                        </ul>
+                        <h4 class="mt">Rol</h4>
+                        <p class="side-text">Desarrollo front-end y lógica de autenticación, junto a un equipo de compañeros.</p>
+                    </aside>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= HABILIDADES ================= -->
+        <section class="section" id="habilidades">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">03 · Habilidades</span>
+                    <h2>Con qué programa</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <span class="skill-num">01</span>
+                        <h3>Angular</h3>
+                        <p>Componentes, rutas, guards y estructura de una aplicación SPA.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-num">02</span>
+                        <h3>TypeScript</h3>
+                        <p>Tipado, interfaces y lógica mantenible en proyectos con JavaScript.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-num">03</span>
+                        <h3>JavaScript</h3>
+                        <p>Lógica de negocio, manipulación del DOM e integración con APIs.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-num">04</span>
+                        <h3>Firebase</h3>
+                        <p>Autenticación, persistencia de sesión y almacenamiento de datos.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-num">05</span>
+                        <h3>Git / GitHub</h3>
+                        <p>Control de versiones y trabajo compartido en equipo.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-num">06</span>
+                        <h3>HTML / CSS</h3>
+                        <p>Maquetación responsive y bases del desarrollo web.</p>
+                    </div>
+                </div>
+
+                <div class="lang-bar reveal">
+                    <div class="lang-item">
+                        <span class="lang-label">Inglés</span>
+                        <span class="lang-level">Intermedio · 4to nivel (en curso)</span>
+                        <div class="lang-track"><i style="width:55%"></i></div>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-label">Español</span>
+                        <span class="lang-level">Nativo</span>
+                        <div class="lang-track"><i style="width:100%"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FORMACIÓN ================= -->
+        <section class="section section-alt" id="formacion">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">04 · Formación</span>
+                    <h2>Estudios y capacitación</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="reveal">
+                        <span class="tl-date">2023 – 2025</span>
+                        <div class="tl-body">
+                            <h3>Técnico Superior en Programación</h3>
+                            <p>Universidad Tecnológica Nacional · Completado</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-date">En curso</span>
+                        <div class="tl-body">
+                            <h3>Programación Web 4.0</h3>
+                            <p>Formación continua en desarrollo web</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-date">En curso</span>
+                        <div class="tl-body">
+                            <h3>Curso de Tecnología</h3>
+                            <p>HILET</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-date">En curso</span>
+                        <div class="tl-body">
+                            <h3>Inglés · 4to nivel</h3>
+                            <p>Instituto Cemen English</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-date">2015 – 2022</span>
+                        <div class="tl-body">
+                            <h3>Secundario completo</h3>
+                            <p>Colegio Alfred Nobel</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ================= CONTACTO ================= -->
+        <section class="section contact" id="contacto">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <span class="section-tag">05 · Contacto</span>
+                    <h2>¿Hablamos?</h2>
+                    <p class="section-sub">
+                        Estoy buscando mi primera experiencia laboral. Si tenés una posición
+                        o un proyecto, escribime y te respondo.
+                    </p>
+                </div>
+
+                <div class="contact-grid reveal">
+                    <a class="contact-card" href="mailto:auterijuli82@gmail.com">
+                        <span class="c-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                        </span>
+                        <span class="c-label">Email</span>
+                        <span class="c-value">auterijuli82@gmail.com</span>
+                    </a>
+
+                    <a class="contact-card" href="https://wa.me/5492236880857" target="_blank" rel="noopener">
+                        <span class="c-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+                        </span>
+                        <span class="c-label">Teléfono</span>
+                        <span class="c-value">+54 9 223 688 0857</span>
+                    </a>
+
+                    <a class="contact-card" href="https://www.linkedin.com/in/agustin-juli%C3%A1n-auteri-85a132305/" target="_blank" rel="noopener">
+                        <span class="c-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4"/></svg>
+                        </span>
+                        <span class="c-label">LinkedIn</span>
+                        <span class="c-value">Agustín Julián Auteri</span>
+                    </a>
+
+                    <div class="contact-card static">
+                        <span class="c-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                        </span>
+                        <span class="c-label">Ubicación</span>
+                        <span class="c-value">Argentina</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>&copy; <span id="year"></span> Julián Auteri</span>
+            <span class="footer-note">Hecho con HTML, CSS y JavaScript</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
